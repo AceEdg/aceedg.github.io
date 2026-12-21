@@ -236,10 +236,18 @@ body[data-theme="dark"] {
     }
   }  
 
-  .search-article {
+  .navbar-search {
+    color: rgba(128, 128, 128, 0.9);
+
     input[type="search"] {
       color: $dark-text-base-color;
+      border-color: $dark-light;
+      background-color: rgba(128, 128, 128, 0.15);
+
       &::-webkit-input-placeholder {
+        color: rgba(128,128,128,0.8);
+      }
+      &::placeholder {
         color: rgba(128,128,128,0.8);
       }
     }
