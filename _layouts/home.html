@@ -13,5 +13,8 @@ home: true
   <h4 class="post-item-title">
     <a href="{{ post.url }}">{{ post.title | escape }}</a>
   </h4>
+  {%- if post.image -%}
+  <img class="post-item-thumb" src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
+  {%- endif -%}
 </article>
 {%- endfor -%}
