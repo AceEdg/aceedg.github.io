@@ -4,16 +4,16 @@ date: 2025-8-8 11:24:16 +0800
 categories: [游戏,PS2]
 tags: [PS2,Ps2游戏,The Lord of The Rings,指环王：王者归来]
 image:
-  path: ./disc.jpg
+  path: /PS2_LordofRings/disc.jpg
 ---
 
 原盘翻下来的，做个备份顺便，分享一下
 
 #**[123网盘链接](https://www.123684.com/s/xeB5Vv-wWNk3)提取码:0JWH**
 
-![](./a.jpg)
+![](/PS2_LordofRings/a.jpg)
 
-![](./b.jpg)
+![](/PS2_LordofRings/b.jpg)
 
-![](./disc.jpg)
+![](/PS2_LordofRings/disc.jpg)
 
