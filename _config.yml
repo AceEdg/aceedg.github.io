@@ -1,21 +1,20 @@
 # Site settings
-title: Klise 主题 # site title
+title: AceEdg的blog # site title
 description: >- # site description
   写关于网络技术和自身经历的文章，像日志一样记录学到的东西，
-  在 <a href="https://github.com/piharpi" target="_blank" rel="noopener">@github</a> 上可以找到他。
+  在 <a href="https://github.com/AceEdg" target="_blank" rel="noopener">@github</a> 上可以找到他。
 lang: zh-CN # default lang
 direction: ltr # text direction "ltr" | "rtl", can be overridden per page
-timezone: Asia/Jakarta # set your timezone
+timezone: Asia/Shanghai # set your timezone
 image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
 repo: https://github.com/piharpi/jekyll-klise # site repo [optional]
 mode: dark # default theme "dark" | "light"
 
 # Profile settings
 author:
-  name: Jekyll Klisé # author name
+  name: AceEdg # author name
   bio: >- # tell to the world
-    极简的 Jekyll 主题，支持明暗两种模式，适合搭建个人网站和博客，
-    在 <a href="https://github.com/piharpi/jekyll-klise" target="_blank" rel="noopener">@github</a> 认识 Klisé 主题。
+    一个喜欢游戏，折腾科技设备的学生 github主页：https://github.com/AceEdg
   username: username # general username
   github: github_username # github username
   twitter: twitter_username # twitter username
@@ -24,7 +23,7 @@ author:
   avatar: /assets/img/avatar.jpg # change with your own avatar
 
 # URL settings
-url: "https://klise.now.sh" #
+url: "https://aceedgsrvrm.de5.net" #
 baseurl:
 permalink: /:title/
 google_analytics: # leave it blank if not wish
