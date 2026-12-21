@@ -7,14 +7,33 @@ home: true
 
 <ul id="search-results"></ul>
 
+<div class="post-cards">
 {%- for post in site.posts -%}
-<article class="post-item">
-  <span class="post-item-date">{{ post.date | date: "%Y年%-m月%-d日" }}</span>
-  <h4 class="post-item-title">
-    <a href="{{ post.url }}">{{ post.title | escape }}</a>
-  </h4>
-  {%- if post.image -%}
-  <img class="post-item-thumb" src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
-  {%- endif -%}
-</article>
+  <article class="post-card">
+    <a class="post-card-body" href="{{ post.url }}">
+      <h2 class="post-card-title">{{ post.title | escape }}</h2>
+      {%- assign card_desc = post.description | default: post.excerpt | strip_html | strip_newlines | strip -%}
+      {%- if card_desc != "" -%}
+      <p class="post-card-desc">{{ card_desc }}</p>
+      {%- endif -%}
+      <div class="post-card-meta">
+        <span class="post-card-date">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><line x1="16" y1="3" x2="16" y2="7"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="3" y1="11" x2="21" y2="11"></line></svg>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
+        </span>
+        {%- if post.tags and post.tags != empty -%}
+        <span class="post-card-tags">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+          {{ post.tags | join: ", " }}
+        </span>
+        {%- endif -%}
+      </div>
+    </a>
+    {%- if post.image -%}
+    <a class="post-card-thumb" href="{{ post.url }}" aria-hidden="true" tabindex="-1">
+      <img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
+    </a>
+    {%- endif -%}
+  </article>
 {%- endfor -%}
+</div>
