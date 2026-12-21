@@ -36,7 +36,7 @@
     gtag("config", "{{ site.google_analytics }}");
   </script>
 {%- endif -%}
-{%- if page.url == '/archive/' or page.layout == 'home' -%}
+{%- if page.layout == 'home' -%}
   <script src="/assets/js/search.min.js"></script>
   <script>
     var sjs = SimpleJekyllSearch({

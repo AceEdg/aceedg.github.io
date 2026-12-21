@@ -1,0 +1,16 @@
+---
+title: 时间线
+permalink: /timeline/
+layout: page
+excerpt: 按时间顺序浏览全部文章。
+comments: false
+---
+
+<ol class="timeline">
+{%- for post in site.posts -%}
+  <li class="timeline-item">
+    <time class="timeline-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
+    <a class="timeline-title" href="{{ post.url }}">{{ post.title | escape }}</a>
+  </li>
+{%- endfor -%}
+</ol>

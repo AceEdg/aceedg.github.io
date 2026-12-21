@@ -2,12 +2,8 @@
   url: /
   external: false
 
-- title: 归档
-  url: /archive/
-  external: false
-
 - title: 时间线
-  url: /#timeline
+  url: /timeline/
   external: false
 
 - title: 关于
