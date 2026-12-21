@@ -71,7 +71,7 @@
       const image = overlay.querySelector(".lightbox-image");
       image.src = src;
       image.alt = alt || "";
-      overlay.setAttribute("aria-label", alt || "Image preview");
+      overlay.setAttribute("aria-label", alt || "图片预览");
       lastFocused = document.activeElement;
       body.classList.add("lightbox-open");
       overlay.classList.add("is-open");

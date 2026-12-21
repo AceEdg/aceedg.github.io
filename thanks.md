@@ -1,13 +1,13 @@
 ---
-title: Acknowledgment
+title: 致谢
 permalink: /thanks/
 layout: page
-excerpt: Thanks to amazing people that i met, who help me out from follishness, connecting me with another good person, giving some advice when i'm at a bad things, pulling me from ordinary to be great.
+excerpt: 感谢我遇到的那些了不起的人，他们帮我走出愚蠢，把我介绍给其他优秀的人，在我处境糟糕时给我建议，把我从平庸拉到出色。
 comments: false
 ---
 
-Thanks to amazing people that i met, who help me out from follishness, connecting me with another good person, giving some advice when i'm at a bad things, pulling me from ordinary to be great.
+感谢我遇到的那些了不起的人，他们帮我走出愚蠢，把我介绍给其他优秀的人，在我处境糟糕时给我建议，把我从平庸拉到出色。
 
 <hr>
 
-Hopefully the knowledge that I got from them can be useful, and become a charity for them, Aamiin.
+希望我从他们那里学到的知识能派上用场，也能成为他们的一份善缘，阿门（Aamiin）。

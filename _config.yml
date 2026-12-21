@@ -1,9 +1,9 @@
 # Site settings
-title: Klise Theme # site title
+title: Klise 主题 # site title
 description: >- # site description
-  He's writing in Bahasa about web technology and experience as a journal 
-  for documentation things that he learned, meet him <a href="https://github.com/piharpi" target="_blank" rel="noopener">@github</a>.
-lang: en-US # default lang
+  写关于网络技术和自身经历的文章，像日志一样记录学到的东西，
+  在 <a href="https://github.com/piharpi" target="_blank" rel="noopener">@github</a> 上可以找到他。
+lang: zh-CN # default lang
 direction: ltr # text direction "ltr" | "rtl", can be overridden per page
 timezone: Asia/Jakarta # set your timezone
 image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
@@ -14,8 +14,8 @@ mode: dark # default theme "dark" | "light"
 author:
   name: Jekyll Klisé # author name
   bio: >- # tell to the world
-    The minimalist Jekyll theme, light and dark mode support, for running a personal site and blog, 
-    meet Klisé theme at <a href="https://github.com/piharpi/jekyll-klise" target="_blank" rel="noopener">@github</a>.
+    极简的 Jekyll 主题，支持明暗两种模式，适合搭建个人网站和博客，
+    在 <a href="https://github.com/piharpi/jekyll-klise" target="_blank" rel="noopener">@github</a> 认识 Klisé 主题。
   username: username # general username
   github: github_username # github username
   twitter: twitter_username # twitter username

@@ -1,22 +1,22 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "欢迎来到 Jekyll！"
 date:   2020-08-29 09:29:20 +0700
 categories: jekyll update
 usemathjax: true
 ---
 
 
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+你会在 `_posts` 目录里找到这篇文章。随便改改它，然后重新构建站点就能看到变化。重建站点的方式有很多种，最常见的是运行 `jekyll serve`，它会启动一个 Web 服务器，并在文件更新时自动重新生成站点。
 
 
-Jekyll requires blog post files to be named according to the following format:
+Jekyll 要求博客文章的文件名遵循下面的格式：
 
 `YEAR-MONTH-DAY-title.MARKUP`
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+其中 `YEAR` 是四位数年份，`MONTH` 和 `DAY` 都是两位数，`MARKUP` 是文件的扩展名，表示文件所用的格式。再往后是必需的 front matter。看看这篇文章的源文件，就能大致了解它是怎么工作的。
 
-Jekyll also offers powerful support for code snippets:
+Jekyll 还提供了强大的代码片段支持：
 
 {% highlight ruby %}
 def print_hi(name)
@@ -26,9 +26,8 @@ print_hi('Tom')
 #=> prints 'Hi, Tom' to STDOUT.
 {% endhighlight %}
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+想了解如何充分发挥 Jekyll 的作用，请查阅 [Jekyll 文档][jekyll-docs]。所有缺陷和新功能需求都可以提到 [Jekyll 的 GitHub 仓库][jekyll-gh]，有疑问也可以在 [Jekyll Talk][jekyll-talk] 上提问。
 
 [jekyll-docs]: https://jekyllrb.com/docs/home
 [jekyll-gh]:   https://github.com/jekyll/jekyll
 [jekyll-talk]: https://talk.jekyllrb.com/
-

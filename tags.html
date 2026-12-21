@@ -1,14 +1,14 @@
 ---
-title: Tags
+title: 标签
 permalink: /tags/
 layout: page
-excerpt: Sorted article by tags.
+excerpt: 按标签分类的文章。
 ---
 
 {%- assign sorted_tags = site.tags | sort -%}
 
 <div class="archive-tags">
-  <a class="tag-item" href="#">all</a>
+  <a class="tag-item" href="#">全部</a>
   {%- for tag in sorted_tags -%}
     {%- capture name -%}{{ tag[0] }}{%- endcapture -%}
     <a class="tag-item" href="#{{ name | slugify }}">{{ name }}</a>
@@ -20,7 +20,7 @@ excerpt: Sorted article by tags.
   <h2 id="{{ name | slugify }}">{{ name | upcase }}</h2>
   {%- for post in tag[1] -%}
     <article class="post-item">
-      <span class="post-item-date">{{ post.date | date: "%b %d, %Y" }}</span>
+      <span class="post-item-date">{{ post.date | date: "%Y年%m月%d日" }}</span>
       <h3 class="post-item-title">
         <a href="{{ post.url }}">{{ post.title | escape }}</a>
       </h3>

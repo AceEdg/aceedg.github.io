@@ -25,8 +25,8 @@
 {%- assign toc_items = toc_items | strip -%}
 
 {%- if toc_items != '' -%}
-<nav class="toc" aria-label="Table of contents">
-  <p class="toc-title">{{ include.title | default: 'Table of Contents' }}</p>
+<nav class="toc" aria-label="目录">
+  <p class="toc-title">{{ include.title | default: '目录' }}</p>
   <ul class="toc-list">
     {{ toc_items }}
   </ul>

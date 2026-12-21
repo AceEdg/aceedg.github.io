@@ -1,18 +1,18 @@
 ---
-title: Colophon
+title: 关于本站
 permalink: /about/
 layout: page
-excerpt: Hello peeps, I'm student of computer science from Banyuwangi, living in Jogjakarta. This blog for documentation about my programming journey, running on jekyll, hosting on netlify and using my own simple theme.
+excerpt: 大家好，我是一名来自 Banyuwangi、现居 Jogjakarta 的计算机科学专业学生。这个博客记录了我在 Jekyll 上的编程之旅，站点托管在 netlify，使用的是我自己写的极简主题。
 comments: false
 ---
 
-He's a student from Banyuwangi, living in Jogjakarta. the blog for documentation about his programming 🎒 journey, running on jekyll, hosting on [now.sh](http://now.sh) and using his own theme, he name it <a href="https://github.com/piharpi/jekyll-klise" target="_blank" rel="noopener">klisé</a>, he also loves to learning web technology; but he often forgot, that a reason why him doing the writing.
+他是一名来自 Banyuwangi、现居 Jogjakarta 的学生。这个博客记录了他的编程 🎒 之旅，运行在 Jekyll 上，托管在 [now.sh](http://now.sh)，用的是他自己写的主题，他给它起名叫 <a href="https://github.com/piharpi/jekyll-klise" target="_blank" rel="noopener">klisé</a>。他也喜欢研究网络技术，只是常常会忘，这正是他要写文章的原因。
 
-If you have a question about him or else, just send a letter to him.
+如果对他或者别的事情有疑问，那就给他写封信吧。
 
-You can [report](http://github.com/piharpi/jekyll-klise/issues/new) if there is an broken link(s) or somethings else.
+如果发现失效的链接或其他问题，欢迎[反馈](http://github.com/piharpi/jekyll-klise/issues/new)。
 
-**may u needs ✨**
+**你可能需要 ✨**
 
 - {{ site.author.email }}
 - github.com/{{ site.author.github }}
