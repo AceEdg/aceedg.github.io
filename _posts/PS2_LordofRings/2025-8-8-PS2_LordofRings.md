@@ -10,9 +10,9 @@ image: "/PS2_LordofRings/disc.jpg"
 
 #**[123网盘链接](https://www.123684.com/s/xeB5Vv-wWNk3)提取码:0JWH**
 
-![](a.jpg)
+![](/PS2_LordofRings/a.jpg)
 
-![](b.jpg)
+![](/PS2_LordofRings/b.jpg)
 
-![](disc.jpg)
+![](/PS2_LordofRings/disc.jpg)
 
