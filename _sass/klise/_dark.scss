@@ -261,4 +261,29 @@ body[data-theme="dark"] {
       }
     }
   }
+
+  // Home timeline
+  .timeline {
+    border-left-color: $dark-smoke;
+
+    .timeline-item {
+      &::before {
+        background-color: $dark-text-link-blue;
+        box-shadow: 0 0 0 4px $dark-black;
+      }
+
+      .timeline-date {
+        color: $dark-gray;
+      }
+
+      .timeline-title {
+        color: $dark-text-base-color;
+
+        &:hover,
+        &:focus {
+          color: $dark-white;
+        }
+      }
+    }
+  }
 }

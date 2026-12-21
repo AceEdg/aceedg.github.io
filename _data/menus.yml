@@ -6,6 +6,10 @@
   url: /archive/
   external: false
 
+- title: 时间线
+  url: /#timeline
+  external: false
+
 - title: 关于
   url: /about/
   external: false # set true if you using external link, see below
