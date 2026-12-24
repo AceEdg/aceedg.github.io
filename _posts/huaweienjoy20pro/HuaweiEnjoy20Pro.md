@@ -10,6 +10,7 @@ image: "/huaweienjoy20pro/01.jpg"
 
 > 作者：AceEdg ｜ 时间：30分钟前 ｜ 机型：iPhone 15
 
+文件：#**[123网盘链接](https://cloud.189.cn/t/EJ7VZzFvUrmy)提取码:0dq**
 首先设备必须解BL锁，这是一切的根本  
 不会解酷安上有教程  
 首先我们需要先查看这个手机的treble支持情况
@@ -59,6 +60,3 @@ fastboot -w
 ![图10](/huaweienjoy20pro/10.jpg)
 
 所有文件在评论区上传 [#ProjectTreble#](https://www.coolapk.com/t/ProjectTreble?type=12) [#华为#](https://www.coolapk.com/t/%E5%8D%8E%E4%B8%BA?type=12) [#华为畅享20pro#](https://www.coolapk.com/t/%E5%8D%8E%E4%B8%BA%E7%95%85%E4%BA%AB20pro?type=12)
-
-
-https://cloud.189.cn/t/EJ7VZzFvUrmy（访问码：0dqq）
