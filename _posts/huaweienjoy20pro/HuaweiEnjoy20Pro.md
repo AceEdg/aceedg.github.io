@@ -60,3 +60,5 @@ fastboot -w
 
 所有文件在评论区上传 [#ProjectTreble#](https://www.coolapk.com/t/ProjectTreble?type=12) [#华为#](https://www.coolapk.com/t/%E5%8D%8E%E4%B8%BA?type=12) [#华为畅享20pro#](https://www.coolapk.com/t/%E5%8D%8E%E4%B8%BA%E7%95%85%E4%BA%AB20pro?type=12)
 
+
+https://cloud.189.cn/t/EJ7VZzFvUrmy（访问码：0dqq）
