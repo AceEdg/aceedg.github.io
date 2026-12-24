@@ -8,6 +8,7 @@ image: "/huaweienjoy20pro/01.jpg"
 > 作者：AceEdg ｜ 时间：30分钟前 ｜ 机型：iPhone 15
 
 文件：#**[天翼](https://cloud.189.cn/t/EJ7VZzFvUrmy)提取码:0dqq**
+      #**[移动](https://yun.139.com/shareweb/#/w/i/2zwSpELmnvm93)提取码:cj9e**
 
 首先设备必须解BL锁，这是一切的根本  
 不会解酷安上有教程  
